@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# CatBoost 运行产物
+catboost_info/
+
+# 日志与临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# CAISO 原始数据副本（黄区，不进公开仓库）
+# 数据所有权归 California ISO；本仓库不重新分发，使用者请按赛事手册自行从 OASIS 获取
+公共数据/训练池_3720行.csv
+公共数据/目标日输入/
